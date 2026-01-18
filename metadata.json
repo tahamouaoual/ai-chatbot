@@ -1,0 +1,8 @@
+{
+  "name": "IronCore Fitness & AI Titan",
+  "description": "A modern gym web application featuring 'Titan', an advanced AI Head Coach powered by Gemini for personalized workout advice and equipment identification.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
